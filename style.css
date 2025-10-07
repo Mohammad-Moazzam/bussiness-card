@@ -1,0 +1,24 @@
+body{
+  margin:20px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.img1{
+  width:150px;
+  background-color: rgb(227, 90, 159);
+  border:1px dotted blue;
+}
+.card{
+  width: 400px;
+  margin-left:0 auto;
+  padding:20px;
+  border:1px dotted blue;
+  display:flex;
+  justify-content: space-around;
+  background-color: #ddebf8;
+  text-align:center;
+  border-bottom: 5px solid rgb(207, 40, 207);
+  color: #2b2839;
+}
+.italic{
+  font-style:italic;
+}
